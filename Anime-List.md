@@ -28,3 +28,23 @@
 | 26 | Oniichan wa Oshimai! |
 | 27 | Urusei Yatsura \(2022\) |
 | 28 | Pokemon: Mezase Pokemon Master |
+| 29 | Mix: Meisei Story - Nidome no Natsu, Sora no Mukou e |
+| 30 | Tengoku Daimakyou |
+| 31 | Jigokuraku |
+| 32 | Yamada-kun to Lv999 no Koi wo Suru |
+| 33 | Edens Zerø 2nd Sason |
+| 34 | Boku no Kokoro no Yabai Yatsu |
+| 35 | Duel Masters Win: Duel Wars-hen |
+| 36 | Tousouchuu: Great Mission |
+| 37 | Tensei Kizoku no Isekai Boukenroku: Jichou wo Shiranai Kamigami no Shito |
+| 38 | Jijou wo Shiranai Tenkousei ga Guigui Kuru. |
+| 39 | My Home Hero |
+| 40 | alice gear aegis Expansion |
+| 41 | Kuma Kuma Kuma Bear Punch! |
+| 42 | Isekai wa Smartphone to Tomo ni. 2  |
+| 43 | Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta |
+| 44 | Kizuna no Allele |
+| 45 | Beyblade Burst QuadStrike |
+| 46 | YouTuNya |
+| 47 | Skip to Loafer |
+| 48 | Tokyo Mew Mew New\~♡ 2nd Season |
