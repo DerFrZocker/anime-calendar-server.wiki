@@ -5,7 +5,7 @@
 | SLC4X9YXN3 | 2.5-jigen no Ririsa                                                                         |
 | DV2GYUA5NH | Atri: My Dear Moments                                                                       |
 | 05DRKMNL22 | Boku no Tsuma wa Kanjou ga Nai                                                              |
-| LUTWE448HX | "Bye-Bye, Earth"                                                                            |
+| LUTWE448HX | Bye-Bye, Earth                                                                              |
 | 8KKVX3P9YK | Delico's Nursery                                                                            |
 | 4YKJUP1KIY | Dungeon no Naka no Hito                                                                     |
 | 19PT3V05ZE | Elf-san wa Yaserarenai.                                                                     |
