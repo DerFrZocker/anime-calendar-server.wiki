@@ -1,4 +1,4 @@
-| Anime-Calendar ID | Anime Title                                                                                                                         | AniDB ID | Crunchyroll ID | MyAnimeList ID | SYOBOI |
+| Anime-Calendar ID | Anime Title                                                                                                                         | AniDB ID | Crunchyroll ID | MyAnimeList ID | Syoboi |
 |-------------------|-------------------------------------------------------------------------------------------------------------------------------------|----------|----------------|----------------|--------|
 | ACLU2V33XS        | Fushigi Dagashiya: Zenitendou                                                                                                       | 15608    |                | 42295          | 5742   |
 | A9CJB93W1D        | Hyakushou Kizoku 2nd Season                                                                                                         | 18328    |                | 57562          | 7194   |
