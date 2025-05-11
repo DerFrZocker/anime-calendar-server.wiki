@@ -1,23 +1,152 @@
-| animeId    | animeName                                                                                   |
-|------------|---------------------------------------------------------------------------------------------|
-| W2JBQNSVRI | "Oshi no Ko" Season 2                                                                       |
-| VEXU7MT8S1 | 0-saiji Start Dash Monogatari                                                               |
-| SLC4X9YXN3 | 2.5-jigen no Ririsa                                                                         |
-| DV2GYUA5NH | Atri: My Dear Moments                                                                       |
-| 05DRKMNL22 | Boku no Tsuma wa Kanjou ga Nai                                                              |
-| LUTWE448HX | Bye-Bye, Earth                                                                              |
-| 8KKVX3P9YK | Delico's Nursery                                                                            |
-| 4YKJUP1KIY | Dungeon no Naka no Hito                                                                     |
-| 19PT3V05ZE | Elf-san wa Yaserarenai.                                                                     |
-| JY8LJ1Y9G5 | Fairy Tail: 100-nen Quest                                                                   |
-| BOC0QBINPX | Giji Harem                                                                                  |
-| YH54B21WPF | Gimai Seikatsu                                                                              |
-| KIOSBS6FVR | Hazurewaku no "Joutai Ijou Skill" de Saikyou ni Natta Ore ga Subete wo Juurin suru made     |
-| HDTH1QG07Q | Isekai Shikkaku                                                                             |
-| TIAZ46HWY5 | Isekai Suicide Squad                                                                        |
-| QUA3IZ1HUF | Isekai Yururi Kikou: Kosodateshinagara Boukensha Shimasu                                    |
-| SV8A3JRUEQ | Kami no Tou: Ouji no Kikan                                                                  |
-| 7VLE7955QI | Katsute Mahou Shoujo to Aku wa Tekitai shiteita.                                            |
-| 41XL5ZH6PH | Kimi to Boku no Saigo no Senjou, Aruiwa Sekai ga Hajimaru Seisen (Zoku-hen)                 |
-| AMJ3W0FTRE | Koi wa Futago de Warikirenai                                                                |
-| TFT0V0KDSC | Kono Sekai wa Fukanzen Sugiru                                                               |
+| Anime-Calendar ID | Anime Title                                                                                                                         | AniDB ID | Crunchyroll ID | MyAnimeList ID | SYOBOI |
+|-------------------|-------------------------------------------------------------------------------------------------------------------------------------|----------|----------------|----------------|--------|
+| ACLU2V33XS        | Fushigi Dagashiya: Zenitendou                                                                                                       | 15608    |                | 42295          | 5742   |
+| A9CJB93W1D        | Hyakushou Kizoku 2nd Season                                                                                                         | 18328    |                | 57562          | 7194   |
+| AV2EP4AX42        | Dragon Ball Daima                                                                                                                   | 18238    |                | 56894          | 7246   |
+| AKPGU3Y6MD        | Shuwawan!                                                                                                                           | 17823    |                | 57357          | 6675   |
+| AFWZICWGAD        | Meitantei Conan                                                                                                                     | 266      |                | 235            | 518    |
+| AR13GGTI3Q        | Kagaku x Bouken Survival!                                                                                                           | 18685    |                | 58137          | 7228   |
+| AMWAXUMNZZ        | Chi. Chikyuu no Undou ni Tsuite                                                                                                     | 17480    |                | 52215          | 7198   |
+| AYEXWR86FN        | Tousouchuu: Great Mission                                                                                                           | 17803    |                | 54040          | 6632   |
+| AF4C8J77JS        | Nanatsu no Taizai: Mokushiroku no Yonkishi (2024)                                                                                   | 18558    |                | 58511          | 7247   |
+| ALZDZMEE4E        | Sazae-san                                                                                                                           | 1830     |                | 2406           | 1168   |
+| AQ53MDW6FY        | Arifureta Shokugyou de Sekai Saikyou Season 3                                                                                       | 17615    |                | 52995          | 7185   |
+| ASHHITFHRZ        | Yoru wa Neko to Issho (2024)                                                                                                        | 18504    |                | 58199          | 7300   |
+| ATUK4G46H6        | Momentary Lily                                                                                                                      | 18600    |                | 58739          | 7313   |
+| A1GBZ1EFIB        | Ao no Hako                                                                                                                          | 18278    |                | 57181          | 7201   |
+| AUFK5XAVL5        | Sorairo Utility (2025)                                                                                                              | 18484    |                | 58066          | 7329   |
+| AG9RA117K1        | Ooi! Tonbo (2024)                                                                                                                   | 18721    |                | 59175          | 7217   |
+| A83JZMKC9D        | Medalist                                                                                                                            | 18030    |                | 55318          | 7276   |
+| AEFLR38KSL        | Asatir 2: Mirai no Mukashibanashi                                                                                                   | 18964    |                | 59499          | 7264   |
+| A9T2W2QS28        | Yuu Gi Ou: Go Rush!!                                                                                                                | 17062    |                | 50607          | 6310   |
+| ADTMF17A4H        | Punirunes: Puni 2                                                                                                                   | 18877    |                | 59512          | 7244   |
+| ASDKPEP33T        | Himitsu no AiPri                                                                                                                    | 18452    |                | 57946          | 6989   |
+| AQQ4DH5K3M        | PazuDora                                                                                                                            | 13733    |                | 37096          | 4896   |
+| AX519IJELP        | Kisaki Kyouiku kara Nigetai Watashi                                                                                                 | 18264    |                | 57050          | 7285   |
+| AK7N8GN7PU        | Mahou Tsukai no Yakusoku                                                                                                            | 18599    |                | 57152          | 7310   |
+| ACKBG2VRL4        | Watashi no Shiawase na Kekkon (2025)                                                                                                | 18205    |                | 56701          | 7308   |
+| A7I7CLZXB6        | Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai                                                                                    | 18627    |                | 58853          | 7317   |
+| AJRR6L8UHS        | Youkai Gakkou no Sensei Hajimemashita!                                                                                              | 18321    | GVDHX85QN      | 57533          | 7207   |
+| A732SBYB2H        | Unnamed Memory Act.2                                                                                                                | 18713    |                | 59142          | 7319   |
+| ADKDSHUSF2        | Hana wa Saku, Shura no Gotoku                                                                                                       | 18683    |                | 59055          | 7303   |
+| ABVUZWDYBA        | Okaimono Panda!                                                                                                                     | 18972    |                | 58827          | 7274   |
+| AQ3WHUXAV8        | Arafou Otoko no Isekai Tsuuhan                                                                                                      | 18818    |                | 59561          | 7314   |
+| ABQRJN7Q74        | Akuyaku Reijou Tensei Ojisan                                                                                                        | 18366    |                | 57719          | 7293   |
+| AGS715DT44        | Sousei no Aquarion: Myth of Emotions                                                                                                | 13987    |                | 54769          | 7326   |
+| AFIGIBVNL4        | Douse, Koishite Shimaunda.                                                                                                          | 18506    |                | 58259          | 7294   |
+| AIK3C2ZWIM        | Nihon e Youkoso Elf-san.                                                                                                            | 18361    |                | 57648          | 7283   |
+| AVHGVA96AK        | Kusuriya no Hitorigoto (2025)                                                                                                       | 18562    | G3KHEVDJ7      | 58514          | 7296   |
+| AA6KHDPZXG        | Ubel Blatt                                                                                                                          | 18499    |                | 58216          | 7298   |
+| APDC3Z3252        | Beyblade X                                                                                                                          | 18181    |                | 56566          | 6862   |
+| A9ZSSX876T        | Baban Baban Ban Vampire                                                                                                             | 18517    |                | 58265          | 7311   |
+| A68RXIAVA3        | Sentai Red Isekai de Boukensha ni Naru                                                                                              | 18809    |                | 59514          | 7320   |
+| ACU1SBDA3S        | Kono Kaisha ni Suki na Hito ga Imasu                                                                                                | 18770    |                | 59361          | 7315   |
+| A9JWL6DU9C        | Shinkansen Henkei Robo Shinkalion: Change the World                                                                                 | 18354    |                | 57798          | 7015   |
+| AZ12VSCUQK        | Mashin Souzou Den Wataru                                                                                                            | 18406    |                | 57827          | 7301   |
+| ADH26GJD7F        | Kimi no Koto ga Dai Dai Dai Dai Daisuki na 100-nin no Kanojo 2                                                                      | 18343    |                | 57616          | 7288   |
+| AYL44ZZ23K        | Jibaku Shounen Hanako-kun 2                                                                                                         | 17791    |                | 53924          | 7342   |
+| AJY3X7HZTK        | Dr. Stone: Science Future                                                                                                           | 18336    |                | 57592          | 7321   |
+| A3EDQQB3KH        | Re:Zero kara Hajimeru Isekai Seikatsu (2024)                                                                                        | 17947    |                | 54857          | 7236   |
+| AG3D7SYZKU        | Neko ni Tensei Shita Ojisan                                                                                                         | 18532    |                | 58395          | 7270   |
+| AUXHJHEAQ3        | Ameku Takao no Suiri Karte                                                                                                          | 18581    |                | 58600          | 7284   |
+| AS1U4Z3SSL        | Farmagia                                                                                                                            | 18696    |                | 59113          | 7295   |
+| AYFTENUAVC        | Class no Daikirai na Joshi to Kekkon Suru Koto ni Natta.                                                                            | 18708    |                | 59135          | 7289   |
+| A8XHS2XVNK        | Touhai: Ura Rate Mahjong Touhai Roku                                                                                                | 18404    |                | 57796          | 7223   |
+| AXTA822IVR        | Sakamoto Days                                                                                                                       | 18654    |                | 58939          | 7287   |
+| A4IQTAKS3B        | UniteUp! Uni:Birth                                                                                                                  | 18141    |                | 56135          | 7327   |
+| ANKAALSBJW        | NEET Kunoichi to Nazeka Dousei Hajimemashita                                                                                        | 18491    |                | 58082          | 7290   |
+| AI6Q8CYR6V        | Mahou Tsukai Precure!! Mirai Days                                                                                                   | 17908    |                | 54717          | 7299   |
+| AFNYKDDAGJ        | Magic Maker: Isekai Mahou no Tsukurikata                                                                                            | 18750    |                | 59265          | 7286   |
+| AQFPEN3JT5        | Grisaia: Phantom Trigger                                                                                                            | 17220    |                | 51119          | 7304   |
+| ASMVJY5UXA        | Honey Lemon Soda                                                                                                                    | 18516    |                | 58271          | 7312   |
+| AU392DCG2K        | Trillion Game                                                                                                                       | 18195    |                | 56662          | 7225   |
+| A8B9C84RQF        | Kimi to Idol Precure                                                                                                                | 19019    |                | 60407          | 7343   |
+| A3JB7D3AYN        | Kijin Gentou Shou                                                                                                                   | 16614    |                | 49778          | 7375   |
+| A4UTIUD8Y7        | Twins Hinahima                                                                                                                      | 19051    |                | 60521          | 7386   |
+| AMGQAIQZJ3        | Wind Breaker Season 2                                                                                                               | 18718    | G3KHEVDPE      | 59160          | 7396   |
+| AU82GJFXQC        | Rock wa Lady no Tashinami Deshite                                                                                                   | 18769    |                | 59360          | 7390   |
+| AV77DYXX52        | Araiguma Calcal-dan                                                                                                                 | 19049    |                | 60506          | 7417   |
+| AZIWCG18PF        | Gamera: Rebirth                                                                                                                     | 17841    |                | 53627          | 7419   |
+| AAY9XKYJ6I        | Anne Shirley                                                                                                                        | 19002    |                | 60334          | 7356   |
+| AP4ZTV79AB        | En`en no Shouboutai San no Shou                                                                                                     | 17420    | GYQWNXPZY      | 51818          | 7395   |
+| AEEMTTDRYP        | Nazotoki wa Dinner no Ato de                                                                                                        | 19011    |                | 60377          | 7389   |
+| AJ7Z5CW7UY        | Danjo no Yuujou wa Seiritsu Suru? (Iya, Shinai!!)                                                                                   | 17565    | G1XHJV0D8      | 52709          | 7384   |
+| ARU34QA5AS        | Ore wa Seikan Kokka no Akutoku Ryoushu!                                                                                             | 18939    | G79H23ZE3      | 60154          | 7372   |
+| AGR4PZTHEG        | Classic Stars                                                                                                                       | 18728    | GDKHZEJKQ      | 59199          | 7411   |
+| AMDECVUIXP        | Kuroshitsuji: Midori no Majo Hen                                                                                                    | 18739    | GYQ43P3E6      | 59228          | 7394   |
+| A8YQCWJ8E1        | Katainaka no Ossan, Kensei ni Naru                                                                                                  | 18793    |                | 59452          | 7371   |
+| AKR9IEAAFV        | Kowloon Generic Romance                                                                                                             | 18917    | GZJH3D8K1      | 60083          | 7391   |
+| AHMG659A79        | Guilty Gear Strive: Dual Rulers                                                                                                     | 18689    | GEXH3W2MZ      | 59070          | 7376   |
+| AIH82HFXJD        | Slime Taoshite 300-nen, Shiranai Uchi ni Level Max ni Nattemashita Sono Ni                                                          | 17110    | GW4HM79VM      | 50738          | 7366   |
+| AEF3YMFN2W        | Chiikawa                                                                                                                            | 16943    |                | 50250          | 6957   |
+| A1G8VLVR2K        | Kinnikuman: Perfect Origin Hen (2025)                                                                                               | 18875    |                | 59914          | 7302   |
+| ATK9XAR5BH        | Shangri-La Frontier: Kusogee Hunter, Kamige ni Idoman to Su (2024)                                                                  | 18578    |                | 58572          | 7180   |
+| AX6D7VT71B        | Chibi Godzilla no Gyakushuu (2024)                                                                                                  | 18631    |                | 58351          | 7063   |
+| ABVZWJPF24        | Kinnikuman: Perfect Origin Hen (2025)                                                                                               | 18875    |                | 59914          | 7302   |
+| ADRVPKR9F1        | Shoushimin Series (2025)                                                                                                            | 18864    | G5PHNM94J      | 59828          | 7397   |
+| AQUJVQW4V2        | Bye Bye, Earth (2025)                                                                                                               | 18862    | G4PH0WJXN      | 59819          | 7412   |
+| AV5CZMJGUZ        | Okinawa de Suki ni Natta Ko ga Hougen Sugite Tsura Sugiru                                                                           | 18095    |                | 55842          | 7324   |
+| AY7K77L8M8        | Zenshuu.                                                                                                                            | 18547    |                | 58502          | 7307   |
+| AIG6RIY4RV        | Salaryman ga Isekai ni Ittara Shitennou ni Natta Hanashi                                                                            | 18768    |                | 59349          | 7306   |
+| AK9681G5GY        | Botsuraku Yotei no Kizoku Dakedo, Hima Datta kara Mahou o Kiwamete Mita                                                             | 18536    |                | 58437          | 7325   |
+| AMHW1DSGFD        | Amagami-san Chi no Enmusubi                                                                                                         | 17994    |                | 55071          | 7196   |
+| AXN5SE5WG5        | Fuguu-shoku "Kanteishi" ga Jitsu wa Saikyou Datta                                                                                   | 18712    |                | 59144          | 7332   |
+| AABT7HX79R        | Ao no Miburo                                                                                                                        | 18193    |                | 56647          | 7259   |
+| AMWZE3XULH        | Aru Majo ga Shinu Made                                                                                                              | 18719    | GMEHME72W      | 59169          | 7361   |
+| AEQI8URZBP        | Ballpark de Tsukamaete!                                                                                                             | 18985    | GVDHX85EQ      | 60293          | 7400   |
+| A1C2WHJFH7        | Haite Kudasai, Takamine-san                                                                                                         | 18794    | G3KHEVD1D      | 59457          | 7385   |
+| ALSRRVZ68T        | Saikyou no Ousama, Nidome no Jinsei wa Nani o Suru?                                                                                 | 18935    | G24H1NWKE      | 60146          | 7403   |
+| AGAG5B91NZ        | Your Forma                                                                                                                          | 18117    |                | 55995          | 7409   |
+| AW4LCN72TN        | Miru: Watashi no Mirai                                                                                                              | 18073    |                | 55727          | 7404   |
+| AGJL7EK37U        | Princession Orchestra                                                                                                               | 18690    |                | 59078          | 7378   |
+| AY5AR78FJH        | Uma Musume: Cinderella Gray                                                                                                         | 18829    |                | 59636          | 7388   |
+| AYVSHR44Z3        | Maebashi Witches                                                                                                                    | 18855    | GW4HM7W1V      | 59744          | 7368   |
+| AI42LDUTKN        | Gorilla no Kami kara Kago Sareta Reijou wa Ouritsu Kishidan de Kawaigarareru                                                        | 18879    | GJ0H7QG3M      | 59935          | 7392   |
+| A5RUDYYCH4        | Lazarus                                                                                                                             | 18130    |                | 56038          | 7415   |
+| A25YDGNIXX        | Chotto dake Ai ga Omoi Dark Elf ga Isekai kara Oikakete Kita                                                                        | 18856    |                | 59745          | 7405   |
+| AL5T1GKWLN        | Kakushite! Makina-san!!                                                                                                             | 18621    |                | 58833          | 7410   |
+| AMEN5UUD8R        | Mono                                                                                                                                | 18546    | G1XHJV0N8      | 58492          | 7420   |
+| A5FAX27Y7J        | Ninja to Koroshiya no Futarigurashi                                                                                                 | 18596    | GNVHKN9EW      | 58725          | 7363   |
+| AZRVR5CYHE        | Kimi to Boku no Saigo no Senjou, Arui wa Sekai ga Hajimaru Seisen Season II                                                         | 16828    | GVDHX8ZD0      | 49981          | 7113   |
+| AS25WYSN1V        | Kanpeki Sugite Kawaige ga Nai to Kon`yaku Hakisareta Seijo wa Ringoku ni Urareru                                                    | 18940    |                | 60157          | 7393   |
+| AYSP347EWU        | Uchuujin Mumu                                                                                                                       | 19018    |                | 60401          | 7374   |
+| A854FX3ILL        | Hana Doll*: Reinterpretation of Flowering                                                                                           | 18802    |                | 55710          | 7369   |
+| A8DRSAMTG3        | Apocalypse Hotel                                                                                                                    | 18838    | GXJHM3G58      | 59675          | 7382   |
+| AXNAE8FD2D        | Kidou Senshi Gundam GQuuuuuuX                                                                                                       | 19027    |                | 60449          | 7364   |
+| A63V78LN2V        | Shiunji-ke no Kodomo-tachi                                                                                                          | 18496    | G9VHN9Q84      | 58131          | 7401   |
+| ALCDH5XYSG        | #Compass 2.0: Sentou Setsuri Kaiseki System                                                                                         | 17754    | GEXH3W29Z      | 53762          | 7370   |
+| AW3Y87I79Q        | Vigilante: Boku no Hero Academia Illegals                                                                                           | 19069    | G79H23ZQ3      | 60593          | 7408   |
+| AS1Q87QXLD        | Aharen-san wa Hakarenai Season 2                                                                                                    | 18798    | GNVHKN72N      | 59466          | 7399   |
+| AVHK7MMVAS        | Chuuzenji-sensei Mononoke Kougiroku: Sensei ga Nazo o Toite Shimau kara.                                                            | 18894    |                | 60009          | 7383   |
+| ALW5CH3ICJ        | Hibi wa Sugiredo Meshi Umashi                                                                                                       | 19083    | GJ0H7QGZM      | 60658          | 7413   |
+| ANKC43EM1D        | Hanakappa                                                                                                                           | 7415     |                | 8336           | 1903   |
+| AUAYL8DIJ6        | A Rank Party o Ridatsu Shita Ore wa, Moto Oshiego-tachi to Meikyuu Shinbu o Mezasu.                                                 | 18852    | GKEH2G004      | 59730          | 7328   |
+| A5W3T5WNUU        | Pocket Monsters (2023)                                                                                                              | 17777    |                | 53876          | 6694   |
+| AZVASMQBX1        | Nmeneko                                                                                                                             | 19197    |                | 60947          | 7440   |
+| AQWEVBWYMS        | Everyday Host                                                                                                                       | 19268    |                | 60535          | 7433   |
+| A56F9TBF9X        | Isshun de Chiryou Shiteita no ni Yakudatazu to Tsuihou Sareta Tensai Chiyushi, Yami Healer to Shite Tanoshiku Ikiru                 | 18528    | G4PH0WJ9G      | 58359          | 7373   |
+| AHYU7JFHZ2        | Summer Pockets                                                                                                                      | 13693    | G0XHWM17X      | 50694          | 7381   |
+| A4A3Q1A4C6        | Kanchigai no Atelier Meister: Eiyuu Party no Moto Zatsuyou-gakari ga, Jitsu wa Sentou Igai ga SSS Rank Datta to Iu Yoku Aru Hanashi | 18931    | GKEH2G0J4      | 60140          | 7387   |
+| A9FAZ4R1BH        | Himitsu no AiPri: Ring Hen                                                                                                          | 19205    |                | 61092          | 7379   |
+| ARCVIY4NDJ        | Cardfight!! Vanguard: Divinez Deluxe Hen                                                                                            | 19050    |                | 54144          | 7330   |
+| AR2YVJQHTC        | Bonobono (2016)                                                                                                                     | 11843    |                | 32353          | 4152   |
+| ABMUZP279V        | Yami Shibai 14                                                                                                                      | 19086    |                | 60410          | 7341   |
+| AN283TCLSC        | Shin Samurai-den Yaiba                                                                                                              | 18612    |                | 58812          | 7430   |
+| AVYC59F8QX        | Kaijuu Sekai Seifuku                                                                                                                | 19270    |                | 60070          | 7443   |
+| AM9YLHAL4R        | Koupen-chan                                                                                                                         | 19058    |                | 60534          | 7442   |
+| AIZ9Z3UDXK        | Yatara Yarashii Fukami-kun                                                                                                          | 19166    |                | 58888          | 7422   |
+| A5PMIFJ8HG        | Masuda Kousuke Gekijou Gag Manga Biyori Go                                                                                          | 19273    |                | 60446          | 7418   |
+| ADX9IV46CT        | Tu Bian Yingxiong X                                                                                                                 | 17694    | GQWH0M1J3      | 53447          | 7435   |
+| AEKYA2QKY2        | Wuliao Jiu Wanjie                                                                                                                   | 18748    |                | 59012          | 7425   |
+| A8PBNW2C73        | Shibuya Hachi (2025)                                                                                                                | 19274    |                | 60612          | 7444   |
+| A8V1SM86GN        | Zatsu Tabi                                                                                                                          | 18046    | GG5H5XQ85      | 55514          | 7380   |
+| ACNTIJDQ8P        | Sentai Dai Shikkaku (2025)                                                                                                          | 18725    |                | 59189          | 7407   |
+| AV47BM14GH        | Chibi Maruko-chan (1995)                                                                                                            | 1842     |                | 6149           | 1169   |
+| AGWANFBVVC        | One Piece                                                                                                                           | 69       | GRMG8ZQZR      | 21             | 350    |
+| A96MJVP497        | Witch Watch                                                                                                                         | 18816    | G5PHNM9P0      | 59597          | 7367   |
+| AWAEXKN6GI        | Ninjala (2022)                                                                                                                      | 17014    |                | 50418          | 6212   |
+| AJWH1WK849        | Teogonia                                                                                                                            | 18583    | GXJHM3GX8      | 58614          | 7406   |
+| AKVUFXKCE1        | Oshiri Tantei 9th Season                                                                                                            |          |                | 58631          | 7431   |
+| A6Y4PY5FPK        | Lycoris Recoil: Friends Are Thieves of Time.                                                                                        | 17864    | G1XHJV2X9      | 59369          | 7448   |
+| AJTXFGKSZR        | Shirobuta Kizoku Desu ga Zense no Kioku ga Haeta no de Hiyoko na Otouto Sodatemasu                                                  | 18760    | GNVHKN9QW      | 59322          | 7446   |
+| A92IBHEVKV        | Umayuru: Pretty Gray                                                                                                                | 19320    |                | 61579          | 7452   |
